@@ -1,3 +1,5 @@
+#### [Core practices](https://aktiasolutions.com/kanban-practices/)
+
 An organization, in the process of embracing Kanban, must put into practice the following core practices. This would help them in successful Kanban implementation.
 
  1. Visualize the workflow
@@ -6,6 +8,8 @@ An organization, in the process of embracing Kanban, must put into practice the 
  4. Make the process and policies explicit
  5. Implement feedback loops
  6. Improve collaboratively
+
+<img src="https://aktiasolutions.com/wp-content/uploads/2020/01/Kanban-Practices-Kanban-Metodo-Kanban-AKTIA-Solutions.jpg" alt=""  width="600px" height="400px">
 
 Let us now understand the core practices in detail.
 
