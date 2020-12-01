@@ -238,7 +238,8 @@ Possibility #1
 
 The bottleneck is only in WS-2. Hence two more items can be pulled from backlog to WS-1 so that there could be some progress in work to be put forth.
 
-![]Possibility #1 Diagram
+![](https://github.com/Yash-777/kanboard/blob/master/Wiki/Bottlenecks_Possibility1.png)
+
 Not recommended: This possibility is not recommended as it would only start too many things rather than taking things to completion.
 
 
@@ -246,7 +247,8 @@ Possibility #2
 
 Increase the WIP limit of the blocked state to a higher number for a brief period of time, so that it can take more work items under it and keep things progressing.
 
-![]Possibility #2 Diagram
+![](https://github.com/Yash-777/kanboard/blob/master/Wiki/Bottlenecks_Possibility2.png)
+
 Not recommended: Increasing the WIP limit can only be a temporary solution and the problem can reoccur soon after the WIP limit is set to its original value.
 
 > Bottleneck mitigation strategies 
@@ -257,7 +259,7 @@ To refine the workflow by adding/removing workstages thereby making the workflow
 
 To re-define the WIP limits of the workstages in such a way that it reduces the chances of bottleneck occurring.
 
-![]Possibility #2 Diagram
+![](https://github.com/Yash-777/kanboard/blob/master/Wiki/Bottlenecks_mitigation.png)
 
 As seen in this board, the WIP limit of WS1 has been revised to 4 from its old value 8. Likewise, WIP limit of WS2 has gone back to its original value 2 from the temporary value 6 considered in possibility #2.
 
@@ -289,7 +291,7 @@ eGarb – process policies
 
 Ben, the lean Kanban coach, observes the workflow and the movement of work items across the Kanban board. It is understood that the bottleneck occurs in the ‘Test’ workstage. On analysis, the WIP limit of ‘Test’ workstage is redefined to 2.
 
-![]Bottleneck - Example
+![](https://github.com/Yash-777/kanboard/blob/master/Wiki/Bottlenecks_Example.png)
 
 Also to handle, escalations and urgent features, an expedite lane was introduced by Ben and any work item that landed in expedite lane was given the highest priority with all other ongoing work being put on hold.
 
