@@ -1,6 +1,9 @@
-> [Understanding Cumulative Flow Diagram](https://zepel.io/agile/reports/cumulative-flow-diagram/)
+> [Cumulative Flow Diagram](https://kanbanize.com/kanban-resources/kanban-analytics/cumulative-flow-diagram)
 
 The cumulative flow diagram is one of the most common charts used to track progress for agile teams. You can generate the chart using just a kanban board with tasks being moved across columns. No additional data is required.
+
+[Understanding Cumulative Flow Diagram](https://zepel.io/agile/reports/cumulative-flow-diagram/)
+![](https://www.acmagile.com/wp-content/uploads/2015/07/cum-flow-2.png)
 
 Question 1:
 
