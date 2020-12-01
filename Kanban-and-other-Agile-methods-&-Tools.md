@@ -4,9 +4,31 @@ Let us compare Kanban with other Agile methods
  
 > Kanban and Scrum
 
+| Parameter | Scrum | kanban |
+| :-- | :-- | :-- |
+| Delivery flow | Every Sprint | Continuous Flow |
+| Work Btches | Works on 'Push mechanisum' in short sprints | Work is picked up as soon as WIP limit falls |
+| WIP | WIP limit is applied by way of Sprint time boxing | WIP limit is applied to each workflow stage and changes on daily basis |
+| Monitoring and Tracking | Burn-down, Burn-up charts | Consolidated flow diagram |
+| Team Roles | Pre-defined and Prescriptive roles | No constraints. All existing roles are allowed |
+| Team | Cross Functional team | Team specializing in particular skills is allowed |
+| Ceremonies & Framework | Sprint planning, Review, Restrospective and daily scrum | Lightweight planning based on WIP continously. daily standup is adopted though not mandetory |
+| Metrics |  Velocity(Story point completed in a sprint) | Lead time, cycle time, throughput |
+| Estimate | Story points | work estimate is based on requirement usually in effort hours |
+| Change | No change within sprints | Change allowed as soon as the WIP limit drops |
+
 > Scrumban
 
 This is an agile methodology describing hybrids of Scrum and Kanban. It is a pull-based iterative system
+
+| Parameter | Scrum | Scrumban |
+| :-- | :-- | :-- |
+| Time-box | Limited by sprints | Limited by WIP |
+| Planning meeting | Sprint planning every sprint and release planning<br />at the start of the project | Whenever needed |
+| Review meeting | End of sprint | At some regular cadence |
+| Retrospective meetings | End of sprint | After every review |
+| Standup meetings | 15minutes in every day in the sprint | Can be done to discuss the blockers,<br/>impediments and other issues<br/>rather than individual update |
+| Key metric | Velocity | Cycle time |
 
 > Kanban and Lean
 
@@ -93,3 +115,4 @@ Comparative analysis of tools
  * [Lean-kit vs. Swift-kanban](https://www.getapp.com/project-management-planning-software/a/leankit-kanban/compare/swift-kanban/)
  * [Swift-kanban vs. Jira](https://comparisons.financesonline.com/jira-vs-swiftkanban)
  * [Kanbanery vs. Jira](https://comparisons.financesonline.com/jira-vs-kanbanery)
+ 
