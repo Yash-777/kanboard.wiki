@@ -3,7 +3,153 @@ Kanban Fundamentals - 8
 Kanban boards       - 4
 Understanding reports in kanban - 7
 Metrix in Kanban    - 7
+Manage Flow of work in Kanban - 6
+Kanban Best Practices - 8
 ```
+
+---
+
+#### Kanban Best Practices
+
+> WIP
+
+
+ * Team can breach/review its WIP limits at regular intervals. The WIP limit of ‘Code’ workstage was breached very frequently – every other day
+ * Implementing WIP limits is essential for implementing a 'Pull based' system
+ * WIP limit indicates the maximum number of 'in-progress' items allowed in a column at any point in time.
+
+A workstage in the work flow can be given a number as the ‘WIP Limit’ that indicates the maximum number of work items that can be present in that workstage at any given point of time. The following points are to be noted regarding WIP limits.
+
+ * It can be different for different workstages in a workflow
+ * The value provided for WIP limit can be revisited as it continuously gets refined
+ * The initial stage (ex: arrival queue, product backlog) and the final stage (ex: release, done) usually does not have WIP limits
+ * The initial workstage may need a WIP limit if there is planning involved on how many items to be picked up for execution
+ * The final workstage may need a WIP limit if the release is manual and the team’s capacity to handle release To help the situation, Ben decides to introduce WIP limits to workstages as appropriate.
+
+> In a team of 'x' to start introducing WIP limit at the workflow stage level.
+
+WIP 2x can consider at starting point.
+
+> Making process policies explicit
+
+Hence it is mandatory for the team to be able to segregate inflowing work items, prioritize it and handle it accordingly inside the Kanban board.
+
+ * Cards in To-Do list must be prioritized by product owner.
+ * Card is considered as completed only after peer code review and unit testing is done
+ * Cards can be moved to Done only after validation by product owner
+
+> Sign of Bottleneck
+
+The downstream entity has completed something by consuming an input provided by upstream entity
+<br/>Therefore, the upstream entity should produce a replacement input for the downstream entity for the production to continue
+
+ * Work is getting stalled in the earlier stages of the workflow.
+ * Members responsible for downstream work are often idle.
+
+> Queues in the Work Stages
+
+ * Queues helps in identifying where the work is getting stuck
+ * Shorter queue lead to shorter wait time
+ * Minimize the amount of work in queues relative to the WIP limit
+ * [WRONG] Minimize the amount of work in queues relative to the WIP limit
+
+
+> 
+
+---
+
+#### Manage Flow of work in Kanban
+
+> Bottleneck appropriate action
+
+Increate WIP limit of the work stages present before the blocked stage untill the blocked stage is free.
+
+[NOT]Change the process to create balanced workflow by rearranging the team composition and change the flow to create balanced WIP limit.
+
+> HIGH WIP limit
+
+ * Allows flexibility to take up new tasks
+ * Allows a steady process in the workflow
+ * Blocks item that take more time
+ * Less focuson completed work
+ 
+> LOW WIP
+
+ * Allows complete control to foresee any bottleneck
+ * Focus on removing blocked items
+ * Allows improved team interaction and frequent revision of policies.
+ 
+> Expedite Lane
+
+When items are taken up in the expedite lane, the work in progress in the regular lane are put on hold, WIP limit is breached if needed and the critical work items are attended to.
+
+ * An expedite lane always help in accommodating high priority items like escalations.
+ * Expidite lane items are worke dby putting on hold the 'in-pregress' work items.
+ * WIP limit breach should breached
+ * An expedite lane can have multiple work items only if team has diverse application skills
+
+---
+
+#### Understanding reports in kanban
+
+> Bottlenecks Scenario
+
+<img src="https://github.com/Yash-777/kanboard/raw/master/Wiki/Bottlenecks_Possibility1.png" alt="" width="800px" height="400px">
+
+**Suitable Solution**: There is a bottleneck situation which can be solved increasing the WIP limit in stage 2 to 5
+
+[Understanding the data on a CFD Chart](https://kanbanize.com/kanban-resources/kanban-analytics/cumulative-flow-diagram)
+
+> The Bands are Progressing in Parallel. (CFD processing parallel over a period of Time.)
+
+<img src="https://kanbanize.com/wp-content/uploads/website-images/kanban-resources/stable-cumulative-flow.png" width="500px" height="250px">
+
+
+**This means that your throughput is stable, and new tasks are entering your workflow in parallel to those that are leaving it.** This is the ideal outcome and shows that you can focus your efforts on shortening your assignments' cycle times.
+
+> A Band is Rapidly Narrowing. (CFD Rapidly Narrowing over a period of Time.)
+
+<img src="https://kanbanize.com/wp-content/uploads/website-images/kanban-resources/unused-capacity-cumulative-flow.png" width="500px" height="250px">
+
+
+**The number of cards that enter the corresponding stage on the Kanban board is higher than the number of assignments leaving it.**
+
+
+> CFD Statements
+
+Cumulative Flow Diagram (CFD) is a simple yet powerful metric that provides you rich information about your system/ team capability at a glance.
+
+The slope of the CFD is an indicator of what your Kanban system's throughput is – the higher the slope, the greater the throughput, throughput being the number of cards delivered per unit of time. ... Increasing thickness of bands indicates a trend of increasing lead-time and cycle times.
+
+ * Higher the slope in te CFD, greater is the throughput.
+ * Increasing thickness of bands indicates a trend of increasing lead-time and cycle times.
+ * Increasing thickness of any individual bands indicates more work being pulled into the stage of the workflow.
+ * CFD fives you a cumilative flow of work through various work stages.
+ * If the bands in the CFD are in parallel and equally spaced, process is stable
+ 
+The various color bands indicate the different stages of the workflow. The height of each band at any point of time indicates the number of cards in that stage at that point in time.
+
+> CFD Kanban system
+
+CFD's can be created for any system where work is being done. it shows the quality of work in a given state at a given point of time.
+[Wrong] CFD's are only relavent for teams that need statistical process control as a part of their organisation standards
+
+> CFD Times Bcklog, LeadTime, CycleTime, WIP
+
+<img  src="https://www.acmagile.com/wp-content/uploads/2015/07/cum-flow-2.png" width="800px" height="400px">
+
+[Docs Mirosoft](https://docs.microsoft.com/en-us/azure/devops/boards/boards/kanban-basics?view=azure-devops)
+
+ ![](https://docs.microsoft.com/en-us/azure/devops/boards/boards/media/quickstart/open-kanban-board-agile-s155.png)
+
+
+> Kanban Board Normal and expedite lane
+
+[Docs Mirosoft](https://docs.microsoft.com/en-us/azure/devops/boards/boards/expedite-work?view=azure-devops)
+
+ ![](https://docs.microsoft.com/en-us/azure/devops/boards/boards/media/alm_ew_introchart_3c.png?view=azure-devops)
+
+
 
 ---
 
@@ -181,20 +327,3 @@ Kanban is **not applicable** in the following scemarios:
 #### Kanban boards
 
 
-#### Understanding reports in kanban
-
-[Understanding the data on a CFD Chart](https://kanbanize.com/kanban-resources/kanban-analytics/cumulative-flow-diagram)
-
-> The Bands are Progressing in Parallel. (CFD processing parallel over a period of Time.)
-
-<img src="https://kanbanize.com/wp-content/uploads/website-images/kanban-resources/stable-cumulative-flow.png" width="500px" height="250px">
-
-
-**This means that your throughput is stable, and new tasks are entering your workflow in parallel to those that are leaving it.** This is the ideal outcome and shows that you can focus your efforts on shortening your assignments' cycle times.
-
-> A Band is Rapidly Narrowing. (CFD Rapidly Narrowing over a period of Time.)
-
-<img src="https://kanbanize.com/wp-content/uploads/website-images/kanban-resources/unused-capacity-cumulative-flow.png" width="500px" height="250px">
-
-
-**The number of cards that enter the corresponding stage on the Kanban board is higher than the number of assignments leaving it.**
