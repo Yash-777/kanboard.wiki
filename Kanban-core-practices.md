@@ -35,36 +35,38 @@ He explains the structure and use of the Kanban board. Let us look at the compon
 
 A Kanban board is used for visualizing the workflow. The components of a Kanban board are as given below.
 
-Workflow– It represents the activities-sequence across different stages, needed for the work completion. Different types of tasks can go through the same workflow even if it takes skipping some intermediate stages.
-Workstages – Each stage in the workflow where a certain amount of progress in the overall work to be done is achieved.
+Workflow– It represents the activities-sequence across different stages, needed for the work completion. Different types of tasks can go through the same workflow even if it takes skipping some intermediate stages.<br/>
+Workstages – Each stage in the workflow where a certain amount of progress in the overall work to be done is achieved.<br/>
 Work items – The task to be done flows across each stage referred to as work items under each stage.
 
 A sample Kanban board is seen as below.
 
-![] Diagram
-Workflow: Backlog -> Workstage 1 -> Workstage 2 -> Workstage 3 -> Done
-Workstages: Workstage 1 (In Progress), Workstage 1 (Ready), Workstage 2 (In Progress), Workstage 2 (Ready), Workstage 3, Backlog (Arrival Queue), Done (Finished Stage)
-Work Items: Work items belonging to two types of tasks (Type 1 and Type 2)
+[]Diagram
+
+Workflow: `Backlog -> Workstage 1 -> Workstage 2 -> Workstage 3 -> Done`<br/>
+Workstages: `Workstage 1 (In Progress), Workstage 1 (Ready), Workstage 2 (In Progress), Workstage 2 (Ready), Workstage 3, Backlog (Arrival Queue), Done (Finished Stage)`<br/>
+Work Items: Work items belonging to two types of tasks (Type 1 and Type 2)<br/>
 Columns: Each workstage is depicted as a column in the board
 
 In eGarb context, Ben holds discussion with his PSM team and ask them to visualize their workflows. They come up with the following workflow stages for the various issues.
 
 Workflow for
 
-Issue Fix (IF):backlog -> code -> test -> quality check -> release
-Feature Fix (FF):backlog -> design -> code -> test -> quality check -> release
-Minor enhacements(new feature idea) (NFI):Backlog -> design -> code -> test -> quality check -> release
- 
+Issue Fix (IF):`backlog -> code -> test -> quality check -> release`<br />
+Feature Fix (FF):`backlog -> design -> code -> test -> quality check -> release`<br />
+Minor enhacements(new feature idea) (NFI):`Backlog -> design -> code -> test -> quality check -> release`<br />
 
 It may be observed that all the types of tasks (IF, FF, NFI) use the same workflow.
 The workstages involved are also common viz. Backlog, Design, Code, Test, Quality Check, Release
 However, IF is seen skipping the ‘Design’ workstage in its workflow.
 
 A snapshot of eGarb’s Kanban board looks like given below.
-![]Diagram
+
+[]Diagram
+
 The following observations are made from the above Kanban board.
-3 types of tasks being dealt with in the board – Issue Fix(IF), New Feature Idea(NFI), Feature Fix(FF)
-Columns in the board – Backlog, Design, Code, Test, Quality Check, Release
+3 types of tasks being dealt with in the board – Issue Fix(IF), New Feature Idea(NFI), Feature Fix(FF)<br/>
+Columns in the board – Backlog, Design, Code, Test, Quality Check, Release<br/>
 Work Items – IF-X, NFI-X, FF-X (X is the number denoting a particular task)
 
 The team have thus visualized their work by identifying the workflow stages for executing the different types of tasks possible in eGarb  application. This is represented using a Kanban board.
@@ -85,13 +87,14 @@ It could also be based on name of team member, type of activity, task sizing or 
 Once the workflow has been identified, the next step is to provide limits on the work items that can be accepted at each workstage present in the workflow. Let us understand the need and the impact of doing this.
 
 On observation and in discussion with the PSM team, Ben understands that the team frequently fails to deliver as they are expected to. On analyzing the situation further Ben learns the following:
+
  * team members are technically competent enough
  * teams over commit beyond their capacity
  * lot of work items flow across the board but not as many reach the release state
 
 > WIP Limits
 
-A workstage in the work flow can be given a number as the ‘WIP Limit’ that indicates the maximum number of work items that can be present in that workstage at any given point of time.
+A workstage in the work flow can be given a number as the ‘WIP Limit’ that indicates the maximum number of work items that can be present in that workstage at any given point of time.<br/>
 The following points are to be noted regarding WIP limits.
 
  * It can be different for different workstages in a workflow
@@ -99,6 +102,7 @@ The following points are to be noted regarding WIP limits.
  * The initial stage (ex: arrival queue, product backlog) and the final stage (ex: release, done) usually does not have WIP limits
  * The initial workstage may need a WIP limit if there is planning involved on how many items to be picked up for execution
  * The final workstage may need a WIP limit if the release is manual and the team’s capacity to handle release
+
 To help the situation, Ben decides to introduce WIP limits to workstages as appropriate.
 
 
@@ -116,14 +120,14 @@ Having understood the merits and demerits in choosing a high or low value number
 Example:
 The sample Kanban board with WIP limits introduced is given below.
 
-![]()Daigaram
+[]Daigaram
 
 Observations from the board:
 
 The backlog and done workstages doesn’t have a WIP limit
 
-WS1 has WIP limit of 5 – this is inclusive of WS1 In Progress and Ready
-WS2 has a WIP limit of 3 and since there are already 3 work items present under WS3, it can’t take any more until a work item moves on to the next workstage
+WS1 has WIP limit of 5 – this is inclusive of WS1 In Progress and Ready<br/>
+WS2 has a WIP limit of 3 and since there are already 3 work items present under WS3, it can’t take any more until a work item moves on to the next workstage<br/>
 WS3 has a WIP limit of 2 and can take one more item at this point of time
 
 ----
