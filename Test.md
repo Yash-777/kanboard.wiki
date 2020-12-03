@@ -78,7 +78,9 @@ Increate WIP limit of the work stages present before the blocked stage untill th
  * Allows complete control to foresee any bottleneck
  * Focus on removing blocked items
  * Allows improved team interaction and frequent revision of policies.
- 
+
+![](https://github.com/Yash-777/kanboard/blob/master/Wiki/WIP%20High%20Low%20Lights.png)
+
 > Expedite Lane
 
 When items are taken up in the expedite lane, the work in progress in the regular lane are put on hold, WIP limit is breached if needed and the critical work items are attended to.
@@ -87,6 +89,8 @@ When items are taken up in the expedite lane, the work in progress in the regula
  * Expidite lane items are worke dby putting on hold the 'in-pregress' work items.
  * WIP limit breach should breached
  * An expedite lane can have multiple work items only if team has diverse application skills
+
+![](https://github.com/Yash-777/kanboard/blob/master/Wiki/CFD%20Normal%20and%20expedite%20lane.png)
 
 ---
 
