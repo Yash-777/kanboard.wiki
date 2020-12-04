@@ -405,3 +405,15 @@ Practical tips
 Quick recap
 
  * In order to collect feedback systematically and in a disciplined way, different meetings can be arranged and followed by the teams
+
+| Condence Meeting | Frequency | Remarks |
+| :-- | :-- | :-- |
+| Standup Meeting | Every day | All the team members participate. Ben oversees. |
+| Operations Review | once in two weeks | Ben and his entire team participate with key stakeholders<br/>form other interfacing teams |
+| Service Delivery Review | once in two weeks | Ben and other key stakeholders participate |
+| Replenishment Meeting | Twice a week | Ben and his entire team participate |
+| Delivery Planning Meeting | once in two weeks | Ben and his entire team participate with key stakeholders<br/>form other interfacing teams |
+| Risk Review | once in two weeks | Ben and other key stakeholders participate |
+| Strategy Review | once in a month | Ben and other key stakeholders participate |
+
+![](https://github.com/Yash-777/kanboard/blob/master/Wiki/WorkflowType.png)
