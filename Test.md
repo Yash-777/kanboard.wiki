@@ -28,7 +28,9 @@ A workstage in the work flow can be given a number as the ‘WIP Limit’ that i
 
 > In a team of 'x' to start introducing WIP limit at the workflow stage level.
 
-WIP 2x can consider at starting point.
+ * X+1
+ * [WRONG]WIP 2x can consider at the starting point.
+
 
 > Making process policies explicit
 
@@ -50,7 +52,7 @@ The downstream entity has completed something by consuming an input provided by 
 
  * Queues helps in identifying where the work is getting stuck
  * Shorter queue lead to shorter wait time
- * Minimize the amount of work in queues relative to the WIP limit
+ * Maximum the amount of work in queues relative to the WIP limit
  * [WRONG] Minimize the amount of work in queues relative to the WIP limit
 
 
@@ -62,16 +64,16 @@ The downstream entity has completed something by consuming an input provided by 
 
 > Bottleneck appropriate action
 
-Increate WIP limit of the work stages present before the blocked stage untill the blocked stage is free.
+Increate WIP limit of the work stages present before the blocked stage until the blocked stage is free.
 
-[NOT]Change the process to create balanced workflow by rearranging the team composition and change the flow to create balanced WIP limit.
+[NOT]Change the process to create a balanced workflow by rearranging the team composition and change the flow to create a balanced WIP limit.
 
 > HIGH WIP limit
 
  * Allows flexibility to take up new tasks
  * Allows a steady process in the workflow
  * Blocks item that take more time
- * Less focuson completed work
+ * Less focus on completed work
  
 > LOW WIP
 
@@ -83,10 +85,10 @@ Increate WIP limit of the work stages present before the blocked stage untill th
 
 > Expedite Lane
 
-When items are taken up in the expedite lane, the work in progress in the regular lane are put on hold, WIP limit is breached if needed and the critical work items are attended to.
+When items are taken up in the expedite lane, the work in progress in the regular lane is put on hold, the WIP limit is breached if needed and the critical work items are attended to.
 
  * An expedite lane always help in accommodating high priority items like escalations.
- * Expidite lane items are worke dby putting on hold the 'in-pregress' work items.
+ * Expedite lane items are worked by putting on hold the 'in-pregress' work items.
  * WIP limit breach should breached
  * An expedite lane can have multiple work items only if team has diverse application skills
 
@@ -123,12 +125,12 @@ When items are taken up in the expedite lane, the work in progress in the regula
 
 Cumulative Flow Diagram (CFD) is a simple yet powerful metric that provides you rich information about your system/ team capability at a glance.
 
-The slope of the CFD is an indicator of what your Kanban system's throughput is – the higher the slope, the greater the throughput, throughput being the number of cards delivered per unit of time. ... Increasing thickness of bands indicates a trend of increasing lead-time and cycle times.
+The slope of the CFD is an indicator of what your Kanban system's throughput is – the higher the slope, the greater the throughput, throughput being the number of cards delivered per unit of time. ... the Increasing thickness of bands indicates a trend of increasing lead-time and cycle times.
 
- * Higher the slope in te CFD, greater is the throughput.
+ * Higher the slope in the CFD, greater is the throughput.
  * Increasing thickness of bands indicates a trend of increasing lead-time and cycle times.
  * Increasing thickness of any individual bands indicates more work being pulled into the stage of the workflow.
- * CFD fives you a cumilative flow of work through various work stages.
+ * CFD fives you a cumulative flow of work through various work stages.
  * If the bands in the CFD are in parallel and equally spaced, process is stable
  
 The various color bands indicate the different stages of the workflow. The height of each band at any point of time indicates the number of cards in that stage at that point in time.
@@ -136,7 +138,7 @@ The various color bands indicate the different stages of the workflow. The heigh
 > CFD Kanban system
 
 CFD's can be created for any system where work is being done. it shows the quality of work in a given state at a given point of time.
-[Wrong] CFD's are only relavent for teams that need statistical process control as a part of their organisation standards
+[Wrong] CFD's are only relevant for teams that need statistical process control as a part of their organisation standards
 
 > CFD Times Bcklog, LeadTime, CycleTime, WIP
 
@@ -200,13 +202,13 @@ Let’s suppose your team needed 10 days to deliver a feature, but has only spen
 
 > Lead Time
 
-`Lead Time: The time difference between the point of time at which request received and the time at shich it was deliered`
+`Lead Time: The time difference between the point of time at which request received and the time at which it was delivered`
 
 The time difference between the point of time at which request was made by the customer for a task and the task outcome was delivered to the customer, sums up the lead time. It includes the process time and the wait time spent by the work items in the queues of different workstages.
 
 The time difference involved in a work item traveling from one workstage to another workstage in the workflow is referred to as the cycle time.
 
-`cycle time:  The time difference between the point of time at which service request started and the time at shich it was deliered`
+`cycle time:  The time difference between the point of time at which service request started and the time at which it was delivered`
 
 
 > Consider the following statistics for the team following kanban
@@ -225,9 +227,9 @@ NOTE: The table indicates that on Day1 we have [A1, A2], D2[A1, A2, A3],  and so
 
 > Request Received, Finish work =  Y and Start Work, Finish Work = X.
 
-X is the Cycle time and Y is the lead time. Cycle time begins at the moment when the new arraival enters "in progress" stage and a team member is actually working on it. Lead time is the total time taken by awork item to move through the entire workflow.
+X is the Cycle time and Y is the lead time. Cycle time begins at the moment when the new arrival enters "in progress" stage and a team member is actually working on it. Lead time is the total time taken by a work item to move through the entire workflow.
 
-> Consider the follwoing metris for a project adopting kanbab. The lead time for a user story is 2 days.THe number of user stories in porgress is 20 on an average. what is the throughput?
+> Consider the follwoing metris for a project adopting kanbab. The lead time for a user story is 2 days. The number of user stories in progress is 20 on an average. what is the throughput?
 
 `Avg. throughput = Work in progress / Avg. lead time = 20/2 = 10 user stories`
 
@@ -239,25 +241,25 @@ X is the Cycle time and Y is the lead time. Cycle time begins at the moment when
 
  * The work is split into multiple stages
  * Minimize idle inventory for lack of warehouse space
- * On demand production (as mentioned above)
+ * On-demand production (as mentioned above)
  
 > Scrum vs Knaban
 
 Metrics:: Scrum: Velocity, Knaban: cycle time
 Time-box:: Scrum: Limited by sprints, Knaban: Limited by WIP
-Changes cannot happen during the sprint where as it can be made anytime in kanban
+Changes cannot happen during the sprint whereas it can be made anytime in kanban
 
 > Kanban
 
- * It is a pull based method(pull work rather than push work): Downsteam wokstage pulls form upstream on need basis
+ * It is a pull-based method(pull work rather than push work): Downstream wokstage pulls from upstream on need basis
  * Defects are never passed on to the next stages
- * Production is leveled throughout the system to prevent the bottlenecks. Inventory and lead times are reduced through Heijunka (leveling of production)
+ * Production is leveled throughout the system to prevent bottlenecks. Inventory and lead times are reduced through Heijunka (leveling of production)
  <br />
  Equally important, Toyota has built up a system of respect for people ingrained in the TPS concept. It puts emphasis on the points as follows:
    * Elimination of waste movements by workers
    * Consideration for workers safety and
    * Self-display of workers capabilities by entrusting them with greater responsibility and authority
- * There is continous fine-tuning of produciton process
+ * There is continuous fine-tuning of the production process
    
    Toyota Production System (TPS)- [link](https://kanbanzone.com/resources/lean/toyota-production-system/)
 
@@ -275,18 +277,18 @@ Toyota has six rules for the effective application of Kanban:
 > Agile approach of Software development
 
  * Respond to changes quickly with quality: WIP: Changes are easier to make even after initial planning, Scrum: No change within sprints.
- * Tesing in each Iteartion/Sprint ensures bugs are cought early
+ * Testing in each Iteration/Sprint ensures bugs are caught early
  * [Wrong: Final product slight vary with initial requirements] The final product is completely aligned to the initial requirements - Final product can be very different than originally intended. Welcome changing requirements, even late in development. Final product can be very different: The initial Agile project might not have a definitive
- * [Agile prospective wrong, Waterfall model write] All-at-once delivery ensures that all the requirements that were signed off are delivered
+ * [Agile perspective wrong, Waterfall model write] All-at-once delivery ensures that all the requirements that were signed off are delivered
  
 > Keywords
 
-Scrum: Velocity, Cross Functional Team
-Kanban: Cycle Time, CFD(Cumilative Flow Diagram)
+Scrum: Velocity, Cross-Functional Team
+Kanban: Cycle Time, CFD(Cumulative Flow Diagram)
 
 > Kanban Principle "Start with what you do now" `Start with what you have – the existing process`
  
- * Kanban focusses on only the existing process. Organisations do not need to reengineer existing process and maintain a stable status quo
+ * Kanban focusses on only the existing process. Organisations do not need to re-engineer the existing process and maintain a stable status quo
  
 Start with what you are doing now: The Kanban Method (hereafter referred to as just Kanban) strongly emphasizes not making any change to your existing setup/ process right away. Kanban must be applied directly to current workflow. Any changes needed can occur gradually over a period of time at a pace the team is comfortable with.
 
@@ -304,11 +306,11 @@ Kanban is useful when incoming work is continuous, teams need to respond extreme
  
 Provides lightweight process which aids a support activity
 
- * Need light weight process
+ * Need lightweight process
  
  * [Not applied] Projects where scope may evolve and teams can expect changes
  
-Kanban is **not applicable** in the following scemarios:
+Kanban is **not applicable** in the following scenarios:
 
  * Task completion requires some research work (unknown requirement) or in cases where task effort cannot be estimated
  * **Tasks evolve and scope is not defined**
@@ -320,7 +322,7 @@ Kanban is **not applicable** in the following scemarios:
  * Helps in Identification and elimination of bottlenecks
  * Helps in Visualizing the workflow for various kinds of work.
  
- Not Appicable
+ Not Applicable
  
  - Helps to work in environment where tasks evolve and scope is not defined
  - Helps in environments where the work item is new to the team
